@@ -1,0 +1,21 @@
+name: deviation-research
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - jupyter
+  - pyyaml
+  - tqdm
+  - pip
+  - pip:
+      - bibtexparser
+      - ruff
+      - black
+      - pytest

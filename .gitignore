@@ -1,0 +1,46 @@
+# === 数据 ===
+03_datasets/_external/
+data/
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.npy
+*.npz
+*.feather
+*.pkl
+!tests/fixtures/*.csv
+!03_datasets/**/sample.csv
+
+# === 实验运行（保留目录占位）===
+05_experiments/runs/*/
+!05_experiments/runs/.gitkeep
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/.venv/
+.env
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# === 编辑器/系统 ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# === Agent 临时 ===
+.codex/tmp/
+.claude/tmp/
+.claude/cache/
+hermes/tmp/
+
+# === 其他 ===
+*.log
+*.tmp

@@ -1,0 +1,20 @@
+# 默认实验配置模板
+experiment:
+  name: default
+  seed: 42
+  tag: baseline
+
+dataset:
+  name: secom        # secom | bosch | tennessee_eastman | ...
+  split:
+    train: 0.6
+    val: 0.2
+    test: 0.2
+
+method:
+  type: b2_iforest    # b1_spc | b2_iforest | proposed | ...
+  params: {}
+
+eval:
+  metrics: [precision, recall, f1, latency]
+  save_dir: 05_experiments/runs

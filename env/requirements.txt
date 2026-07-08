@@ -1,0 +1,30 @@
+# 数据科学核心
+numpy
+pandas
+scipy
+scikit-learn
+
+# 时序 / 异常
+statsmodels
+tslearn
+
+# 可视化
+matplotlib
+seaborn
+plotly
+
+# 实验配置与追踪
+pyyaml
+tqdm
+
+# 文献/写作
+bibtexparser
+
+# 代码质量
+ruff
+black
+pytest
+
+# 可选：深度学习（按需启用）
+# torch
+# pytorch-lightning
